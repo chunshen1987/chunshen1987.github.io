@@ -1,0 +1,159 @@
+schema: hugoblox/author/v1
+slug: chun-shen
+is_owner: true
+name:
+  display: Chun Shen
+  given: Chun
+  family: Shen
+role: Assistant Professor of Physics
+bio: |
+  I am a theoretical physicist. My expertise lies in high energy nuclear theory
+  and relativistic fluid dynamics. I am interested in understanding the many-body
+  behaviour of strongly interacting matter.
+
+  Apart from being a physicist, I am interested in learning new computation skills
+  and data science techniques. I also enjoy swimming, baseball, rock climbing, and
+  kayaking. At leisure time, I like to read Japanese manga and follow a few Japanese
+  animation series.
+
+affiliations:
+  - name: Wayne State University
+    url: https://clas.wayne.edu/physics/
+  - name: RIKEN BNL Research Center
+    url: https://www.bnl.gov/riken/
+
+links:
+  - icon: at-symbol
+    url: mailto:chunshen@wayne.edu
+    label: E-mail Me
+  - icon: academicons/inspire
+    url: https://inspirehep.net/author/profile/Chun.Shen.1
+    label: INSPIRE-HEP
+  - icon: academicons/google-scholar
+    url: https://scholar.google.com/citations?user=HEtbL2UAAAAJ&hl=en
+    label: Google Scholar
+  - icon: academicons/cv
+    url: /cv/CV_ChunSHEN.pdf
+    label: CV
+  - icon: brands/github
+    url: https://github.com/chunshen1987
+    label: GitHub
+  - icon: brands/youtube
+    url: https://www.youtube.com/channel/UCMAVm1dV6H9NnoAlVmhc2uw
+    label: YouTube
+  - icon: hero/presentation-chart-bar
+    url: https://speakerdeck.com/chunshen1987
+    label: Speaker Deck
+
+interests:
+  - Precision fluid dynamical modelling of quark-gluon plasma at finite baryon density
+  - Jet and electromagnetic tomography in strongly-coupled systems
+  - Rapid thermalization and out-of-equilibrium physics of many-body QCD
+  - Gluon saturation and 3D imaging of nucleus at high energy
+
+education:
+  - degree: PhD in Theoretical Physics
+    institution: The Ohio State University
+    start: 2009-09-01
+    end: 2014-08-31
+    year: 2014
+    summary: |
+      Advisor: Prof. [Ulrich Heinz](https://physics.osu.edu/people/heinz.9).
+      Thesis: [The standard model for relativistic heavy-ion collisions and electromagnetic tomography](https://etd.ohiolink.edu/pg_10?0::NO:10:P10_ACCESSION_NUM:osu1405931790).
+  - degree: BS in Applied Physics
+    institution: Shanghai Jiao Tong University
+    start: 2005-09-01
+    end: 2009-06-30
+    year: 2009
+    summary: |
+      Advisor: Prof. Lie-Wen Chen.
+      Thesis: Nuclear Surface Property and Its Isospin Dependence.
+
+experience:
+  - role: Assistant Professor
+    org: Wayne State University
+    start: 2018-08-01
+    summary: |
+      Tenure-track faculty at Wayne State University, adjunct with the RIKEN BNL
+      Research Center (RBRC).
+  - role: Goldhaber Fellow
+    org: Brookhaven National Laboratory
+    start: 2016-09-01
+    end: 2018-08-31
+    summary: |
+      Distinguished postdoctoral fellow working on theoretical modeling of
+      relativistic heavy-ion collisions.
+  - role: Postdoctoral Fellow
+    org: McGill University
+    start: 2014-10-01
+    end: 2016-09-30
+  - role: Research Assistant
+    org: The Ohio State University
+    start: 2009-09-01
+    end: 2014-08-31
+
+awards:
+  - title: DOE Early Career Award
+    awarder: U.S. Department of Energy
+    date: "2021-06-01"
+    url: https://research.wayne.edu/news/wayne-state-physics-professor-awarded-doe-early-career-research-program-grant-42680
+    icon: hero/trophy
+  - title: IUPAP Young Scientist Prize in Nuclear Physics
+    awarder: International Union of Pure and Applied Physics
+    date: "2019-02-01"
+    url: http://iupap.org/commissions/c12-nuclear-physics/news/
+    summary: >-
+      "For his groundbreaking contributions to the field of high energy nuclear
+      physics, and in particular his development of a comprehensive code package
+      dynamically simulating all stages of relativistic heavy-ion collisions of
+      importance for the investigation of strongly-coupled quark-gluon plasmas."
+    icon: hero/trophy
+  - title: Goldhaber Fellowship
+    awarder: Brookhaven National Laboratory
+    date: "2016-04-01"
+    url: https://www.bnl.gov/HR/goldhaber/news/
+    summary: >-
+      The most prestigious postdoc fellowship offered by Brookhaven National
+      Laboratory, awarded to candidates with exceptional talent and credentials who
+      have a strong desire for independent research at the frontiers of their fields.
+    icon: hero/trophy
+  - title: J. Robert Oppenheimer Fellowship (declined)
+    awarder: Los Alamos National Laboratory
+    date: "2016-01-01"
+    summary: >-
+      The most prestigious postdoc fellowship offered by Los Alamos National
+      Laboratory, recognizing individuals whose research aligns with the Laboratory's
+      mission and who have demonstrated outstanding ability in research.
+    icon: hero/trophy
+  - title: APS Dissertation Award in Nuclear Physics
+    awarder: American Physical Society
+    date: "2015-10-01"
+    url: https://www.aps.org/programs/honors/prizes/prizerecipient.cfm?last_nm=Shen&first_nm=Chun&year=2016
+    summary: >-
+      "For his successful prediction of anisotropic flow in Pb+Pb collisions at the
+      LHC, his elucidation of the 'direct photon flow puzzle', and his contributions
+      to the development of a computational tool of viscous fluid dynamics enabling
+      precision studies of relativistic heavy-ion collisions."
+    icon: hero/trophy
+  - title: Chinese National Award for Outstanding Ph.D. Students Abroad
+    awarder: Chinese Government
+    date: "2014-01-01"
+    summary: >-
+      Recognizes top Chinese Ph.D. students across all fields of study around the
+      world who study abroad without financial support from the Chinese government.
+    icon: hero/trophy
+  - title: Elizabeth Clay Howald Presidential Fellowship
+    awarder: The Ohio State University
+    date: "2012-10-01"
+    summary: >-
+      Recognizes outstanding scholarship and research ability across all fields of
+      study. One of only two recipients of a named Presidential Fellowship in the
+      2012 Fall competition.
+    icon: hero/trophy
+  - title: Outstanding Academic Papers by Students (OAPS)
+    awarder: Shanghai Jiao Tong University
+    date: "2009-04-01"
+    summary: >-
+      Recognizes outstanding research by undergraduate students across all fields.
+      The only recipient in physics in the 2009 competition.
+    icon: hero/trophy
