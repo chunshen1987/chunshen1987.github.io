@@ -41,3 +41,11 @@ hugo server        # http://localhost:1313
 Pushing to `master` triggers `.github/workflows/deploy.yml`, which builds the site with the
 Hugo version pinned in `hugoblox.yaml` and deploys it to GitHub Pages. In the repository
 settings, **Pages → Build and deployment → Source** must be set to **GitHub Actions**.
+
+### Syncing publications from INSPIRE-HEP
+
+`python3 scripts/import_inspire.py` (needs PyYAML) downloads all records of the
+[INSPIRE author profile](https://inspirehep.net/authors/1279546) and rewrites
+`content/publications/`. Existing bundles keep their figure, `featured` flag, awards, tags and
+extra links; bibliographic metadata is refreshed. Add a `featured.png` to any new paper folder to
+give it a thumbnail.

@@ -1,20 +1,27 @@
 ---
-title: "Dynamically Exploring the QCD Matter at Finite Temperatures and Densities: A Short Review"
+title: "Dynamical exploring the QCD matter at finite temperatures and densities-a short review"
 authors:
-  - "S. Wu"
+  - "Shanjin Wu"
   - "Chun Shen"
-  - "H. Song"
-date: "2021-04-28"
+  - "Huichao Song"
+date: "2021-04-27"
 publication_types: ["article-journal"]
 publication:
   name: "Chin. Phys. Lett"
+  volume: "38"
+  pages: "081201"
 peer_reviewed: true
-abstract: "We show that an event-shape engineering based on the mean transverse momentum of charged hadrons, [pt], provides an optimal handle on the strength of the magnetic field created in central heavy-ion collisions at high energy. This is established through quantitative evaluations of the correlation existing between the event-by-event magnetic field produced by the spectator protons in 5.02 TeV Pb + Pb collisions and the event-by-event [pt] at a given collision centrality. We argue that the event selection based on [pt] provides a better handle on the magnetic field than the more traditional selection based on the event ellipticities. Advan- tages brought by this new method for the experimental search of the chiral magnetic effect are discussed."
+abstract: "We provide a concise review on recent theory advancements towards full-fledged (3+1)D dynamical descriptions of relativistic nuclear collisions at finite baryon density. Heavy-ion collisions at different collision energies produce strongly-coupled matter and probe the QCD phase transition at the crossover, critical point, and first-order phase transition regions. Dynamical frameworks provide a quantitative tool to extract properties of hot QCD matter and map fireballs to the QCD phase diagram. Outstanding challenges are highlighted when confronting current theoretical frameworks with current and forthcoming experimental measurements from the RHIC beam energy scan programs."
 tags:
   - "Review"
 featured: false
 hugoblox:
   ids:
+    inspire: "1860974"
     arxiv: "2104.13250"
     doi: "10.1088/0256-307X/38/8/081201"
+links:
+  - type: "custom"
+    url: "https://inspirehep.net/literature/1860974"
+    label: "INSPIRE"
 ---

@@ -1,0 +1,29 @@
+---
+title: "Systematics of parton-medium interaction from RHIC to LHC"
+authors:
+  - "Thorsten Renk"
+  - "Jussi Auvinen"
+  - "Kari J. Eskola"
+  - "Ulrich Heinz"
+  - "Hannu Holopainen"
+  - "Risto Paatelainen"
+  - "Chun Shen"
+date: "2011-06-01"
+publication_types: ["paper-conference"]
+publication:
+  name: "J. Phys. G"
+  volume: "38"
+  pages: "124089"
+peer_reviewed: false
+abstract: "Despite a wealth of experimental data for high-P_T processes in heavy-ion collisions, discriminating between different models of hard parton-medium interactions has been difficult. A key reason is that the pQCD parton spectrum at RHIC is falling so steeply that distinguishing even a moderate shift in parton energy from complete parton absorption is essentially impossible. In essence, energy loss models are effectively only probed in the vicinity of zero energy loss and, as a result, at RHIC energies only the pathlength dependence of energy loss offers some discriminating power. At LHC however, this is no longer the case: Due to the much flatter shape of the parton p_T spectra originating from 2.76 AGeV collisions, the available data probe much deeper into the model dynamics. A simultaneous fit of the nuclear suppression at both RHIC and LHC energies thus has great potential for discriminating between various models that yield equally good descriptions of RHIC data alone."
+featured: false
+hugoblox:
+  ids:
+    inspire: "913446"
+    arxiv: "1106.2392"
+    doi: "10.1088/0954-3899/38/12/124089"
+links:
+  - type: "custom"
+    url: "https://inspirehep.net/literature/913446"
+    label: "INSPIRE"
+---
