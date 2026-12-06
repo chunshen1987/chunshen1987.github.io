@@ -1,14 +1,43 @@
-### This webpage is created with the [Resume](https://startbootstrap.com/template-overviews/resume/) theme for [Bootstrap](http://getbootstrap.com/) created by [Start Bootstrap](http://startbootstrap.com/). 
+# chunshen1987.github.io
 
-## Status
+Personal academic homepage of Chun Shen, built with [Hugo](https://gohugo.io/) and the
+[HugoBlox Academic CV](https://github.com/HugoBlox/theme-academic-cv) theme.
 
-[![GitHub license](https://img.shields.io/badge/license-MIT-blue.svg)](https://raw.githubusercontent.com/BlackrockDigital/startbootstrap-resume/master/LICENSE)
-[![npm version](https://img.shields.io/npm/v/startbootstrap-resume.svg)](https://www.npmjs.com/package/startbootstrap-resume)
-[![Build Status](https://travis-ci.org/BlackrockDigital/startbootstrap-resume.svg?branch=master)](https://travis-ci.org/BlackrockDigital/startbootstrap-resume)
-[![dependencies Status](https://david-dm.org/BlackrockDigital/startbootstrap-resume/status.svg)](https://david-dm.org/BlackrockDigital/startbootstrap-resume)
-[![devDependencies Status](https://david-dm.org/BlackrockDigital/startbootstrap-resume/dev-status.svg)](https://david-dm.org/BlackrockDigital/startbootstrap-resume?type=dev)
+## Layout
 
+| What | Where |
+| --- | --- |
+| Profile, bio, links, experience, education, awards | `data/authors/chun-shen.yaml` (photo: `assets/media/authors/chun-shen.jpg`) |
+| Homepage sections | `content/_index.md` |
+| Experience / teaching / awards page | `content/experience.md` |
+| Publications (one folder per arXiv ID, with `featured.png`) | `content/publications/<arxiv-id>/index.md` |
+| News items (one folder each, with `featured.*`) | `content/news/<yyyy-mm-slug>/index.md` |
+| CV PDF and other static files | `static/` (e.g. `static/cv/CV_ChunSHEN.pdf`) |
+| Site settings, menu | `config/_default/` |
 
-## Copyright and License
+### Adding a paper
 
-Copyright 2013-2018 Blackrock Digital LLC. Code released under the [MIT](https://github.com/BlackrockDigital/startbootstrap-resume/blob/gh-pages/LICENSE) license.
+Copy an existing folder in `content/publications/`, rename it to the arXiv ID, replace
+`featured.png`, and edit `index.md`. Set `featured: true` to show it under
+"Highlighted Publications" on the homepage. Setting `hugoblox.ids.arxiv` / `doi` creates the
+Preprint / DOI buttons automatically.
+
+### Adding news
+
+Copy a folder in `content/news/`, change the date, title, summary, link and image.
+
+## Local preview
+
+Requires Hugo extended (≥ 0.163), Go, Node.js and pnpm.
+
+```sh
+brew install hugo go pnpm
+pnpm install
+hugo server        # http://localhost:1313
+```
+
+## Deployment
+
+Pushing to `master` triggers `.github/workflows/deploy.yml`, which builds the site with the
+Hugo version pinned in `hugoblox.yaml` and deploys it to GitHub Pages. In the repository
+settings, **Pages → Build and deployment → Source** must be set to **GitHub Actions**.

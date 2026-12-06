@@ -1,0 +1,20 @@
+# Navigation Links
+main:
+  - name: Bio
+    url: /
+    weight: 10
+  - name: Research
+    url: /#research
+    weight: 20
+  - name: Publications
+    url: publications/
+    weight: 30
+  - name: News
+    url: news/
+    weight: 40
+  - name: Experience
+    url: experience/
+    weight: 50
+  - name: CV
+    url: cv/CV_ChunSHEN.pdf
+    weight: 60
