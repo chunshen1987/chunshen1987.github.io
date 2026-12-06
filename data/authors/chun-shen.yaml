@@ -5,7 +5,7 @@ name:
   display: Chun Shen
   given: Chun
   family: Shen
-role: Assistant Professor of Physics
+role: Associate Professor of Physics
 bio: |
   I am a theoretical physicist. My expertise lies in high energy nuclear theory
   and relativistic fluid dynamics. I am interested in understanding the many-body
@@ -70,12 +70,16 @@ education:
       Thesis: Nuclear Surface Property and Its Isospin Dependence.
 
 experience:
+  - role: Associate Professor
+    org: Wayne State University
+    start: 2023-08-01
+    summary: |
+      Faculty at Wayne State University, adjunct with the RIKEN BNL Research
+      Center (RBRC).
   - role: Assistant Professor
     org: Wayne State University
     start: 2018-08-01
-    summary: |
-      Tenure-track faculty at Wayne State University, adjunct with the RIKEN BNL
-      Research Center (RBRC).
+    end: 2023-07-31
   - role: Goldhaber Fellow
     org: Brookhaven National Laboratory
     start: 2016-09-01
